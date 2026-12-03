@@ -1770,7 +1770,14 @@ const RESOURCE_LINK_SECTIONS = [
         },
       ],
       [
-        { title: "Clipboard File", url: "/clipboard-file.xlsx" },
+        {
+          title: "Clipboard File",
+          url: "#",
+          gallery: [
+            { title: "Clipboard File", url: "/clipboard-file.xlsx" },
+            { title: "2027 Clipboard Test", url: "/2027-clipboard-test.xlsx" },
+          ],
+        },
         { title: "Scheduler File", url: "https://tylerjohnson7.sharepoint.com/:x:/s/SterlingRestaurants/IQCyGS3m2z1IQ7knMvjOpV6WAb1VW8aEfT0idWpdc0w20iw?e=9PMqnc" },
         {
           title: "Date Label Order Guide",

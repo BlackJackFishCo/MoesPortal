@@ -1478,6 +1478,11 @@ const POSITION_DOCS = {
     { title: "Burrito-Taco Pack",        url: "/burrito-taco-pack.pdf" },
     { title: "Taco Pack",                url: "/taco-pack.pdf" },
     { title: "Burrito Pack",             url: "/burrito-pack.pdf" },
+    { title: "Chicken Bacon Guac Wrap",   url: "/chicken-bacon-guac-wrap.pdf" },
+    { title: "Southwest Chicken Wrap",    url: "/southwest-chicken-wrap.pdf" },
+    { title: "Veggie Wrap",               url: "/veggie-wrap.pdf" },
+    { title: "Spicy Chicken Wrap",        url: "/spicy-chicken-wrap.pdf" },
+    { title: "Spicy Chicken",             url: "/spicy-chicken.pdf" },
   ],
   catering: [
     { title: "Catering Pan Weights",     url: "/catering-pan-weights.pdf" },

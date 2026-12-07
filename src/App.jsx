@@ -1892,7 +1892,7 @@ const RESOURCE_LINK_SECTIONS = [
     rows: [
       [
         { title: "Accident, Injury, & Workers Comp Claim Form FL/GA/AL/NC/SC", url: "/sterling-claims-packet-south.pdf" },
-        { title: "Workers Comp Reporting", url: "#" },
+        { title: "Accident, Injury, & Workers Comp Claim Form NY/NJ", url: "/sterling-claims-packet-north.pdf" },
         { title: "NY/NJ Sexual Harassment Form", url: "/nj-sexual-harassment-complaint-form.pdf" },
       ],
     ],

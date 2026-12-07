@@ -1891,16 +1891,9 @@ const RESOURCE_LINK_SECTIONS = [
     color: "#E74C3C",
     rows: [
       [
-        {
-          title: "Accident & Injury Claim Form",
-          url: "#",
-          gallery: [
-            { title: "Claims Packet", url: "/sterling-claims-packet.pdf" },
-            { title: "Sterling Claims Packet (NY/NJ Only)", url: "/sterling-north-claims-packet-ny-nj.pdf" },
-          ],
-        },
-        { title: "Workers Comp Reporting", url: "/workers-comp-claim-reporting.pdf" },
-        { title: "Workers Comp Form", url: "/workers-comp-form.pdf" },
+        { title: "Accident & Injury Claim Form", url: "#" },
+        { title: "Workers Comp Reporting", url: "#" },
+        { title: "Workers Comp Form", url: "#" },
         { title: "NY/NJ Sexual Harassment Form", url: "/nj-sexual-harassment-complaint-form.pdf" },
       ],
     ],

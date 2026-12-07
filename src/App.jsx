@@ -1893,7 +1893,6 @@ const RESOURCE_LINK_SECTIONS = [
       [
         { title: "Accident & Injury Claim Form", url: "#" },
         { title: "Workers Comp Reporting", url: "#" },
-        { title: "Workers Comp Form", url: "#" },
         { title: "NY/NJ Sexual Harassment Form", url: "/nj-sexual-harassment-complaint-form.pdf" },
       ],
     ],

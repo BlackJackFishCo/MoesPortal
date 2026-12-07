@@ -1891,7 +1891,7 @@ const RESOURCE_LINK_SECTIONS = [
     color: "#E74C3C",
     rows: [
       [
-        { title: "Accident & Injury Claim Form", url: "#" },
+        { title: "Accident, Injury, & Workers Comp Claim Form FL/GA/AL/NC/SC", url: "/sterling-claims-packet-south.pdf" },
         { title: "Workers Comp Reporting", url: "#" },
         { title: "NY/NJ Sexual Harassment Form", url: "/nj-sexual-harassment-complaint-form.pdf" },
       ],
